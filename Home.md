@@ -1,1 +1,2 @@
-Welcome to the Spade-Work-Record wiki!
+삽질 기록장
+흠냐흠냐
