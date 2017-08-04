@@ -1,3 +1,1 @@
-삽질 기록장
-
-실수를 줄이자
+![](https://image.freepik.com/free-icon/shovel-and-ground_318-44078.jpg)
