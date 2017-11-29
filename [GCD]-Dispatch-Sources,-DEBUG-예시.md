@@ -62,6 +62,7 @@ Hi, I am: <GooglyPuff.PhotoCollectionViewController: 0x7fbf0af08a10>
 ```
 
 ![](https://koenig-media.raywenderlich.com/uploads/2016/12/debug_change_navitem_2-284x500.png)
+
 이후, 다시 실행하면, 앱의 navigationItem.prompt가 WOOT!로 바뀌어있을 것이다.
 
 
