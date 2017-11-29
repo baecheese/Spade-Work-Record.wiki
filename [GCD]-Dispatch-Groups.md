@@ -131,7 +131,7 @@ downloadGroup.notify(queue: DispatchQueue.main) {
 ### 이유
 1. for로 처음 실행했던 것보다 병렬적으로 스레드를 실행하기 위해 드는 비용이 더 큼
 
-☀️ DispatchQueue.concurrentPerform(iterations:execute:)는 아주 큰 set를 반복하는 데에 사용하기 적절함
+    ☀️ DispatchQueue.concurrentPerform(iterations:execute:)는 아주 큰 set를 반복하는 데에 사용하기 적절함
 
 2. 앱을 만드는 시간은 제한적이다. 최적화에 대한 노력은 눈에 띄고 가치있는 것을 선택하라.
 3. 이런 작업들은 함께 일하는 동료 개발자들과 협의 요망...
