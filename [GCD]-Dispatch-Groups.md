@@ -89,8 +89,8 @@ downloadGroup.notify(queue: DispatchQueue.main) { // 2
   completion?(storedError)
 }
 ```
-	1. 새로 구현된 async에서는 main thread를 차단하지 않는다 (둘러싸고 잇던 글로벌 디스패치 해제)
-	2. notify(queue:work:)는 비동기 완료 클로저 역할을 한다. dispatch group에 등록했던 작업이 완료되면 main queue로 완료 작업이 실행되도록 지정.
+1. 새로 구현된 async에서는 main thread를 차단하지 않는다 (둘러싸고 잇던 글로벌 디스패치 해제)
+2. notify(queue:work:)는 비동기 완료 클로저 역할을 한다. dispatch group에 등록했던 작업이 완료되면 main queue로 완료 작업이 실행되도록 지정.
 
 ### for in 대신 DispatchQueue.concurrentPerform 쓰기 - Concurrency Looping
 * for 문을 통해 진행했던 이미지 다운로드를 DispatchQueue.concurrentPerform(iterations:execute:)로 변경할 수 있다.
@@ -131,7 +131,7 @@ downloadGroup.notify(queue: DispatchQueue.main) {
 ### 이유
 1. for로 처음 실행했던 것보다 병렬적으로 스레드를 실행하기 위해 드는 비용이 더 큼
 
--> DispatchQueue.concurrentPerform(iterations:execute:)는 아주 큰 set를 반복하는 데에 사용하기 적절함
+☀️ DispatchQueue.concurrentPerform(iterations:execute:)는 아주 큰 set를 반복하는 데에 사용하기 적절함
 
 2. 앱을 만드는 시간은 제한적이다. 최적화에 대한 노력은 눈에 띄고 가치있는 것을 선택하라.
 3. 이런 작업들은 함께 일하는 동료 개발자들과 협의 요망...
