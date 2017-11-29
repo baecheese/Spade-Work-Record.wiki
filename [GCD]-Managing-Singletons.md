@@ -98,7 +98,7 @@ func addPhoto(_ photo: Photo) {
 	* dispacth barrier을 추적할 때
 	* 클로저로 프로세스 데이터를 사용하기 전에 operation을 기다릴 때
 #### -> 이 때는 DeadLock을 주의해야 한다.
-* 첫 번째 작업이 두 번째 작업이 끝날 때까지 기다려야 한다. (무한 대기)
+* 첫 번째 작업이 두 번째 작업이 끝날 때까지 기다리게 됨. (무한 대기)
 
 ####  sync 사용 시기
 1. main queue
