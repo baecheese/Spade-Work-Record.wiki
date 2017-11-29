@@ -50,3 +50,6 @@ downloadGroup.notify(queue: DispatchQueue.main) {
 6. 랜덤 숫자가 1이면 block을 취소한다. 대기열에서 실행은 하지 않고 대기하던 block이 취소된다.
 7. 취소된 블록을 dispatch group에서 제거한다.
 
+### 참고 자료
+
+[Grand Central Dispatch Tutorial for Swift 3: Part 2/2](https://www.raywenderlich.com/148515/grand-central-dispatch-tutorial-swift-3-part-2)
