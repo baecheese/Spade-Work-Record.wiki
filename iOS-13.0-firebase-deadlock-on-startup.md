@@ -25,8 +25,8 @@ class AppDelegate: UIResponder ... {
  - Firebase Configure 해주는 부분을 주석처리 하면 현상이 사라짐
 
 ### 파이어베이스 깃헙 이슈 관련 쓰레드
-https://github.com/firebase/firebase-ios-sdk/issues/3270
-구글 파이어베이스 팀에서 iOS 13.0 에서 생기는 버그임을 인지하고 6.4.0 버전으로 업데이트를 권유
+* https://github.com/firebase/firebase-ios-sdk/issues/3270
+  * 구글 파이어베이스 팀에서 iOS 13.0 에서 생기는 버그임을 인지하고 6.4.0 버전으로 업데이트를 권유
 
 ### 해결방안 및 결과
  - 업데이트 도중에 생긴 Catalina 업데이트 관련 CocoaPod 에러
